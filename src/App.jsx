@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import axios from 'axios';
 
-const API_KEY = 'c6bea4'; // Replace with your OMDb API key
+const API_KEY = 'c6bea4';
 
 const App = () => {
   const [query, setQuery] = useState('');
